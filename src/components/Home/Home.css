@@ -353,3 +353,79 @@
     }
   }
 }
+
+.no-invitation {
+  width: 100dvw;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../../assets/bg_inv.png");
+  background-position: center center;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+
+  img {
+    @media (orientation: portrait) {
+      width: 50%;
+    }
+
+    @media (orientation: landscape) {
+      width: 150px;
+    }
+  }
+
+  h2 {
+    font-size: 2rem;
+    line-height: 35px;
+    font-weight: bold;
+    font-family: var(--sans);
+    color: var(--gold);
+    text-align: center;
+    z-index: 3;
+    margin: 2rem;
+  }
+
+  .return {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--bg);
+    font-family: var(--sans);
+    border: none;
+    border-radius: 80px;
+    background-color: var(--principal);
+
+    @media (320px <= width <= 767px) {
+      padding: 8px 20px;
+      font-size: 1rem;
+    }
+
+    @media (768px <= width <= 1023px) {
+      padding: 15px 20px;
+      font-size: 1.2rem;
+    }
+
+    @media (1024px <= width <= 1199px) {
+      padding: 20px 30px;
+      font-size: 1.4rem;
+    }
+
+    @media (1200px <= width <= 1919px) {
+      padding: 10px 20px;
+      font-size: 1rem;
+    }
+
+    @media (1920px <= width <= 2600px) {
+      padding: 10px 20px;
+      font-size: 1rem;
+    }
+
+    @media (2661px <= width) {
+      padding: 25px 25px;
+      font-size: 2rem;
+    }
+  }
+}
