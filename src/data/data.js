@@ -1,11 +1,10 @@
 const data = [
   {
     id: 1,
-    name: "Fam. Torres Murguía",
-    phone: "476 728 4676",
-    adults: 3,
+    name: "Ma. de la Luz Chávez Torres",
+    adults: 1,
     kids: 0,
-    url: "fam-torres-murguia",
+    url: "ma-de-la-luz-chavez-torres",
   },
   {
     id: 2,

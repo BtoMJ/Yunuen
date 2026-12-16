@@ -7,8 +7,8 @@ function App() {
     <BrowserRouter>
       <div className="app-container centered">
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/invitacion" element={<Invitation />} />
+          <Route path="/:fam" element={<Home />} />
+          <Route path="/invitacion/:fam" element={<Invitation />} />
         </Routes>
       </div>
     </BrowserRouter>
