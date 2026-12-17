@@ -22,7 +22,7 @@ function Places() {
             <img src={templo} alt="templo" />
             <h2>
               <FaChurch className="icon-place" />
-              Ceremonia <span>4:30 p.m.</span>
+              Ceremonia <span>4:30 pm</span>
             </h2>
             <h3>Templo de Los Dominicos</h3>
             <h4>
@@ -43,7 +43,7 @@ function Places() {
             <img src={salon} alt="Salón Chicago" />
             <h2>
               <HiBuildingLibrary className="icon-place" />
-              Recepción <span>6:00 p.m.</span>
+              Recepción <span>6:00 pm</span>
             </h2>
             <h3>Salón Chicago</h3>
             <h4>Blvd. Aquiles Serdán #1151, Col. Sta. María </h4>
