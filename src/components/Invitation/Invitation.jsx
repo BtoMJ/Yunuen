@@ -13,8 +13,6 @@ import "./Invitation.css";
 function Invitation() {
   const { fam } = useParams();
 
-  console.log("URL", fam);
-
   const guest = data.find((item) => item.url === fam);
   return (
     <>

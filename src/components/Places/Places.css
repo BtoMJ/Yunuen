@@ -181,14 +181,6 @@
       justify-content: flex-start;
       position: relative;
       left: -5px;
-      /*
-      position: relative;
-      opacity: 0;
-
-      animation: slideInLeft linear forwards;
-      animation-timeline: scroll(y root);
-      animation-range-start: contain;
-      animation-range: entry 10% cover 30%; */
 
       @media (320px <= width <= 1199px) {
         width: 25%;

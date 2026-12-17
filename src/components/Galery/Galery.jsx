@@ -4,7 +4,6 @@ import image1 from "../../assets/yunuen/imagen-1.jpeg";
 import image2 from "../../assets/yunuen/imagen-2.jpeg";
 import image3 from "../../assets/yunuen/imagen-3.jpeg";
 import image4 from "../../assets/yunuen/imagen-4.jpeg";
-// import image5 from "../../assets/yunuen/imagen-5.jpeg";
 import "./Galery.css";
 
 const images = [
@@ -12,7 +11,6 @@ const images = [
   { id: 2, url: image2, alt: "Mariposa azul" },
   { id: 3, url: image3, alt: "Espejo y flor" },
   { id: 4, url: image4, alt: "Libro con flores" },
-  // { id: 5, url: image5, alt: "Cojín con moño" },
 ];
 
 function Galery() {
@@ -52,10 +50,7 @@ function Galery() {
           className="modal-overlay"
           onClick={() => setIndiceSeleccionado(null)}
         >
-          <div
-            className="modal-content"
-            onClick={(e) => e.stopPropagation()} // Evita cerrar si se hace clic en la imagen
-          >
+          <div className="modal-content" onClick={(e) => e.stopPropagation()}>
             <button
               className="modal-close"
               onClick={() => setIndiceSeleccionado(null)}
