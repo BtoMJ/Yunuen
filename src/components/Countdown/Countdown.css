@@ -215,6 +215,14 @@
   justify-content: center;
   text-align: center;
   margin-bottom: 2rem;
+  position: relative;
+  top: 20px;
+  opacity: 0;
+
+  animation: fade-up-in linear forwards;
+  animation-timeline: scroll(y root);
+  animation-range-start: contain;
+  animation-range: entry 0% cover 15%;
 
   .number-container {
     display: flex;

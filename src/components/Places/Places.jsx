@@ -1,6 +1,6 @@
 import { FaMapSigns, FaChurch } from "react-icons/fa";
 import { HiBuildingLibrary } from "react-icons/hi2";
-import ScrollBar from "../ScrollBar/ScrollBar";
+import VerticalScrollProgress from "../VerticalScrollProgress/VerticalScrollProgress";
 import { TbLocation } from "react-icons/tb";
 import templo from "../../assets/templo.jpg";
 import salon from "../../assets/salon.jpg";
@@ -14,7 +14,7 @@ function Places() {
 
       <div className="scroll-items">
         <div className="scroll-bar">
-          <ScrollBar />
+          <VerticalScrollProgress />
         </div>
 
         <div className="scroll-places">
@@ -22,7 +22,7 @@ function Places() {
             <img src={templo} alt="templo" />
             <h2>
               <FaChurch className="icon-place" />
-              Ceremonia
+              Ceremonia <span>4:30 p.m.</span>
             </h2>
             <h3>Templo de Los Dominicos</h3>
             <h4>
@@ -43,7 +43,7 @@ function Places() {
             <img src={salon} alt="Salón Chicago" />
             <h2>
               <HiBuildingLibrary className="icon-place" />
-              Recepción
+              Recepción <span>6:00 p.m.</span>
             </h2>
             <h3>Salón Chicago</h3>
             <h4>Blvd. Aquiles Serdán #1151, Col. Sta. María </h4>

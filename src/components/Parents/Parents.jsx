@@ -29,7 +29,7 @@ function Parents() {
       <div className="parents">
         <h3>Mis Padrinos</h3>
         <p>Georgina del Carmen Chávez Rodriguez</p>
-        <p>Juan Manuel Tapia</p>
+        <p>Juan Manuel Tapia Farfán</p>
       </div>
     </section>
   );
