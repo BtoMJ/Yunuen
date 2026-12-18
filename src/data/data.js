@@ -96,7 +96,7 @@ const data = [
     id: 14,
     name: "Jonathan Díaz Medina",
     adults: 2,
-    kids: 1,
+    kids: 0,
     url: "jonathan-diaz-medina",
   },
   {
