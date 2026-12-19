@@ -7,7 +7,7 @@ function Confirm({ guest }) {
   const sendToWhatsapp = () => {
     const message = `${guest?.name} Confirma asistencia al evento`;
 
-    const phone = "5214774752030";
+    const phone = "5214761273014";
 
     const urlWhatsApp = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
     window.open(urlWhatsApp, "_blank");
