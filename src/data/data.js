@@ -133,12 +133,13 @@ const data = [
     kids: 0,
     url: "fam-vazquez-chavez",
   },
+  { id: "hasta aquí mandé ya" },
   {
     id: 20,
     name: "Fam. Chávez Vásquez",
     adults: 2,
     kids: 0,
-    url: "fam-chavez-vazquez",
+    url: "fam-chavez-vasquez",
   },
   {
     id: 21,
@@ -154,11 +155,10 @@ const data = [
     kids: 0,
     url: "fam-estrada-cardenas",
   },
-  { id: "hasta aquí mandé ya" },
   {
     id: 23,
     name: "Fam. Carpio Chávez",
-    adults: 3,
+    adults: 4,
     kids: 0,
     url: "fam-carpio-chavez",
   },
